@@ -1,0 +1,30 @@
+/* Write your CSS here */
+.appointment-item {
+  border: 1px solid #b5b7c4;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  color: #171f46;
+  font-weight: 500;
+}
+
+.date {
+  color: #b5b7c4;
+  font-size: 14px;
+}
+
+.star-btn {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.star-img {
+  width: 20px;
+}
